@@ -1,7 +1,7 @@
 {
   "_readme": "~/work/playground 하위 디렉토리 추적 파일. 갱신 시 `scripts/scan-dirs.sh` 출력과 이 파일의 `directories` 키를 대조해서, 여기 없는 항목만 조사해 projects.json 에 추가하고 이 파일을 갱신한다. 키 형태는 스캐너 출력과 같아야 한다(컨테이너 하위는 `datalab/gofish` 형식). status: showcased(쇼케이스 등록됨, slug 는 projects.json 의 slug) / excluded(사용자가 제외 지시) / skipped(등록 가치 없음, reason 참고) / container(부모는 카드 아님, 하위는 스캔 후보 — datalab 처럼 쇼케이스 앱을 담는 컨테이너. skipped/excluded 와 달리 하위를 막지 않는다).",
   "playgroundPath": "~/work/playground",
-  "lastScanned": "2026-11-28",
+  "lastScanned": "2026-11-29",
   "directories": {
     "notion": {
       "status": "skipped",
@@ -733,6 +733,25 @@
     "shirudo": {
       "status": "skipped",
       "reason": "본인 프로젝트 아님 — OpenAI/Cisco가 발표한 외부 오픈소스(shirudo-dev/shirudo) 클론, 커밋 작성자도 전부 외부 메인테이너"
+    },
+    "asm": {
+      "status": "showcased",
+      "slug": "oyasm",
+      "note": "EASM MVP (ASM-기획서.md 구현), GitHub 비공개(seongilp/oyasm 404)라 카드 github는 null, 로컬 실행만(배포 없음)이라 live도 null"
+    },
+    "cvp": {
+      "status": "skipped",
+      "reason": "완전히 빈 디렉토리 (파일 없음)"
+    },
+    "office": {
+      "status": "showcased",
+      "slug": "soc-diorama",
+      "note": "보안관제센터 3D 디오라마, wrangler.jsonc에 soc.zihado.com 커스텀 도메인 설정돼 있으나 DNS 미해결(curl 000)이라 live는 null, GitHub 비공개(seongilp/soc 404)라 github도 null. 하위 office/Untitled 는 기존에 skipped 처리돼 있어 유지"
+    },
+    "stock.zihado.com": {
+      "status": "showcased",
+      "slug": "stock-zihado-com",
+      "note": "토스증권 계좌 대시보드, wrangler.jsonc에 stock.zihado.com 커스텀 도메인 설정돼 있으나 DNS 미해결(curl 000)이라 live는 null"
     }
   }
 }
