@@ -1914,6 +1914,34 @@
           "github": null,
           "started": "2026-12-03",
           "updated": "2026-12-03"
+        },
+        {
+          "slug": "oysign",
+          "name": "oysign",
+          "folder": "oysign",
+          "oneLiner": "PDF를 공유해서 서명받는 전자서명 서비스",
+          "does": [
+            "PDF를 업로드하면 Vercel Blob에 저장하고 서명 요청 링크를 생성",
+            "링크를 받은 사람이 문서 위에 손글씨 서명을 그려 원하는 위치·크기로 배치",
+            "서명이 완료되면 서명 이미지를 PDF에 합성해 결과 문서를 제공"
+          ],
+          "stack": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "pdf-lib",
+            "pdfjs-dist",
+            "Vercel Blob"
+          ],
+          "learn": [
+            "PDF 페이지 좌표계에 캔버스로 그린 서명을 정확히 겹쳐 합성하는 방법",
+            "업로드-공유-서명-완료로 이어지는 문서 상태를 설계하는 법"
+          ],
+          "status": "working",
+          "live": "https://oysign.vercel.app",
+          "github": null,
+          "started": "2026-12-07",
+          "updated": "2026-12-07"
         }
       ]
     },
