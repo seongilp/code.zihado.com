@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "100개 서비스 만들기 프로젝트",
-    "subtitle": "1년 동안 100개의 서비스를 만드는 프로젝트 — 지금까지 117개",
+    "subtitle": "1년 동안 100개의 서비스를 만드는 프로젝트 — 지금까지 120개",
     "intro": "1년 동안 100개의 서비스를 만들어 보기로 했습니다. 혼자서, 그리고 AI와 짝을 이뤄 웹 서비스부터 모바일 앱, 데스크탑 도구, 자동화 봇, 보안 인프라까지 만들어 왔어요. 거창하지 않아도 '직접 굴러가는 것'을 만드는 게 코딩의 시작입니다. 각 프로젝트마다 '무엇을 만들었나'와 '여러분이 배울 수 있는 것'을 정리했어요.",
     "audience": "동네 주민 코딩 교육용",
     "generatedAt": "2026-09-05",
@@ -2710,6 +2710,32 @@
           "github": "https://github.com/seongilp/vmail",
           "started": "2026-11-22",
           "updated": "2026-11-22"
+        },
+        {
+          "slug": "ko-ime",
+          "name": "ko-ime (한영전환 지연 수정)",
+          "folder": "macos/ko-ime",
+          "oneLiner": "macOS Caps Lock 한영전환이 늦거나 씹히는 문제를 hidutil 키 리매핑만으로 없애는 작은 도구",
+          "does": [
+            "Caps Lock(과 오른쪽 Command)을 F18로 리매핑해 '짧게/길게' 판정 지연 없이 즉시 입력 전환되게 만듦",
+            "F18을 시스템의 '이전 입력 소스 선택' 단축키로 지정해 한/영 전환을 처리",
+            "LaunchAgent로 로그인 시·60초 간격으로 리매핑을 재적용해 재부팅·일시 해제 문제를 방지"
+          ],
+          "stack": [
+            "hidutil",
+            "launchd",
+            "Shell",
+            "Homebrew Tap"
+          ],
+          "learn": [
+            "macOS가 Caps Lock을 '짧게/길게'로 구분 처리하며 생기는 입력 지연의 원인과 hidutil 키 리매핑으로 우회하는 법",
+            "launchd LaunchAgent로 설정을 주기적으로 재적용하고 Homebrew Tap으로 배포하는 법"
+          ],
+          "status": "working",
+          "live": null,
+          "github": "https://github.com/seongilp/ko-ime",
+          "started": "2026-12-13",
+          "updated": "2026-12-13"
         }
       ]
     },
