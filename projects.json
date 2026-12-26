@@ -1942,6 +1942,33 @@
           "github": null,
           "started": "2026-12-07",
           "updated": "2026-12-07"
+        },
+        {
+          "slug": "github-stars",
+          "name": "GitHub 스타 저장소 브라우저",
+          "folder": "github",
+          "oneLiner": "내가 스타 준 GitHub 저장소를 검색·필터·정렬로 다시 찾아보는 도구",
+          "does": [
+            "이름·설명·토픽으로 즉시 검색, 언어별 칩 필터와 스타순/최근스타/최근업데이트/이름순 정렬 지원",
+            "검색어·필터·정렬 상태를 URL 쿼리에 저장해 결과 링크를 그대로 공유 가능",
+            "무한 스크롤(IntersectionObserver)로 수천 개 스타 저장소를 끊김 없이 탐색"
+          ],
+          "stack": [
+            "Next.js 16",
+            "React 19",
+            "Tailwind CSS v4",
+            "GitHub REST API",
+            "Vercel"
+          ],
+          "learn": [
+            "GitHub REST API 페이지네이션으로 스타 전체 목록 수집하기",
+            "useDeferredValue + IntersectionObserver로 대량 리스트를 부드럽게 필터링하는 패턴"
+          ],
+          "status": "working",
+          "live": "https://github-stars-lemon.vercel.app",
+          "github": null,
+          "started": "2026-12-26",
+          "updated": "2026-12-26"
         }
       ]
     },
